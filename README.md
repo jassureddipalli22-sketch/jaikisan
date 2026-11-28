@@ -1,4 +1,4 @@
-# jaikisan
+# Jai Kisan
 From Seed to Harvest, Every Decision Smarter
 
 Jay Kisan is a mobile-first web application built to help farmers in Andhra Pradesh and Telangana check crop symptoms, track local weather and soil moisture, compare harvest prices, and look up safe pesticide dosages in Telugu (te-IN), Hindi (hi-IN), and English (en-IN).
